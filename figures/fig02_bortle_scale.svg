@@ -1,0 +1,302 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 404" width="720" height="404" style="background:#ffffff;font-family:Helvetica, Arial, sans-serif;">
+<defs></defs>
+<rect width="720" height="404" fill="#ffffff"/>
+<text x="20" y="28" font-size="14" font-weight="700" fill="#0f172a">The Bortle Dark-Sky Scale (Classes 1–9)</text>
+<text x="700" y="28" text-anchor="end" font-size="11" fill="#475569">Darker &amp; fainter targets at top</text>
+<rect x="18" y="44" width="160" height="30" rx="5" fill="#050914" stroke="#cbd5e1" stroke-width="0.8"/>
+<circle cx="135.0" cy="62.4" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.1" cy="58.4" r="1.4" fill="#ffffff" opacity="0.95"/>
+<circle cx="147.4" cy="60.3" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="123.8" cy="64.3" r="1.1" fill="#ffffff" opacity="0.95"/>
+<circle cx="35.7" cy="61.7" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="164.4" cy="60.1" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="133.1" cy="60.2" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="136.8" cy="55.1" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="40.7" cy="49.6" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="87.8" cy="57.7" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="76.1" cy="53.3" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="157.3" cy="57.2" r="1.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="116.0" cy="66.1" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="142.1" cy="53.7" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.7" cy="50.2" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="55.2" cy="54.6" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="103.0" cy="54.9" r="1.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="31.3" cy="62.2" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="142.8" cy="60.1" r="1.5" fill="#ffffff" opacity="0.95"/>
+<circle cx="114.2" cy="64.7" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="132.7" cy="62.3" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="73.8" cy="57.1" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="163.7" cy="65.3" r="1.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="152.4" cy="52.3" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="135.6" cy="49.5" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="50.4" cy="50.8" r="0.9" fill="#ffffff" opacity="0.95"/>
+<circle cx="90.1" cy="63.4" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="28.4" cy="58.2" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="44.5" cy="52.2" r="1.1" fill="#ffffff" opacity="0.95"/>
+<circle cx="121.7" cy="59.0" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="130.7" cy="52.0" r="1.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="163.3" cy="62.9" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="69.6" cy="57.9" r="0.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="76.1" cy="56.6" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="90.6" cy="55.0" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="49.7" cy="61.6" r="1.4" fill="#ffffff" opacity="0.55"/>
+<circle cx="41.0" cy="56.2" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="91.5" cy="50.8" r="1.4" fill="#ffffff" opacity="0.55"/>
+<circle cx="55.1" cy="51.4" r="1.5" fill="#ffffff" opacity="0.55"/>
+<circle cx="119.8" cy="68.2" r="1.5" fill="#ffffff" opacity="0.55"/>
+<circle cx="85.8" cy="67.2" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="143.6" cy="63.0" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="124.2" cy="54.3" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="67.6" cy="68.4" r="0.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="143.5" cy="64.6" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="139.5" cy="63.3" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="78.6" cy="58.0" r="1.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="64.1" cy="54.4" r="1.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="121.6" cy="50.9" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="42.4" cy="67.1" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="51.2" cy="58.1" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="23.1" cy="53.0" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="136.9" cy="55.1" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="119.1" cy="60.6" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="125.0" cy="52.5" r="0.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="136.0" cy="66.1" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="89.0" cy="64.2" r="1.1" fill="#ffffff" opacity="0.55"/>
+<circle cx="105.0" cy="63.4" r="1.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="42.4" cy="57.6" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="38.7" cy="61.5" r="1.5" fill="#ffffff" opacity="0.55"/>
+<rect x="188" y="44" width="136" height="30" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="197" y="63" font-size="11.5" font-weight="700" fill="#0f172a">Class 1</text>
+<text x="245" y="63" font-size="10" fill="#475569">Excellent Dark</text>
+<rect x="332" y="44" width="370" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="344" y="63" font-size="11" fill="#0f172a">Milky Way casts shadows; M33 naked eye</text>
+<rect x="18" y="78" width="160" height="30" rx="5" fill="#0b132b" stroke="#cbd5e1" stroke-width="0.8"/>
+<circle cx="135.0" cy="96.4" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.1" cy="92.4" r="1.4" fill="#ffffff" opacity="0.95"/>
+<circle cx="147.4" cy="94.3" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="123.8" cy="98.3" r="1.1" fill="#ffffff" opacity="0.95"/>
+<circle cx="35.7" cy="95.7" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="164.4" cy="94.1" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="133.1" cy="94.2" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="136.8" cy="89.1" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="40.7" cy="83.6" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="87.8" cy="91.7" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="76.1" cy="87.3" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="157.3" cy="91.2" r="1.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="116.0" cy="100.1" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="142.1" cy="87.7" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.7" cy="84.2" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="55.2" cy="88.6" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="103.0" cy="88.9" r="1.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="31.3" cy="96.2" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="142.8" cy="94.1" r="1.5" fill="#ffffff" opacity="0.95"/>
+<circle cx="114.2" cy="98.7" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="132.7" cy="96.3" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="73.8" cy="91.1" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="163.7" cy="99.3" r="1.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="152.4" cy="86.3" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="135.6" cy="83.5" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="50.4" cy="84.8" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="90.1" cy="97.4" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="28.4" cy="92.2" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="44.5" cy="86.2" r="1.1" fill="#ffffff" opacity="0.55"/>
+<circle cx="121.7" cy="93.0" r="0.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="130.7" cy="86.0" r="1.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="163.3" cy="96.9" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="69.6" cy="91.9" r="0.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="76.1" cy="90.6" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="90.6" cy="89.0" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="49.7" cy="95.6" r="1.4" fill="#ffffff" opacity="0.55"/>
+<circle cx="41.0" cy="90.2" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="91.5" cy="84.8" r="1.4" fill="#ffffff" opacity="0.55"/>
+<circle cx="55.1" cy="85.4" r="1.5" fill="#ffffff" opacity="0.55"/>
+<circle cx="119.8" cy="102.2" r="1.5" fill="#ffffff" opacity="0.55"/>
+<circle cx="85.8" cy="101.2" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="143.6" cy="97.0" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="124.2" cy="88.3" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="67.6" cy="102.4" r="0.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="143.5" cy="98.6" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="139.5" cy="97.3" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="78.6" cy="92.0" r="1.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="64.1" cy="88.4" r="1.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="121.6" cy="84.9" r="1.0" fill="#ffffff" opacity="0.55"/>
+<rect x="188" y="78" width="136" height="30" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="197" y="97" font-size="11.5" font-weight="700" fill="#0f172a">Class 2</text>
+<text x="245" y="97" font-size="10" fill="#475569">Typical Dark</text>
+<rect x="332" y="78" width="370" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="344" y="97" font-size="11" fill="#0f172a">Airglow visible; rich Milky Way dust lanes</text>
+<rect x="18" y="112" width="160" height="30" rx="5" fill="#112042" stroke="#cbd5e1" stroke-width="0.8"/>
+<circle cx="135.0" cy="130.4" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.1" cy="126.4" r="1.4" fill="#ffffff" opacity="0.95"/>
+<circle cx="147.4" cy="128.3" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="123.8" cy="132.3" r="1.1" fill="#ffffff" opacity="0.95"/>
+<circle cx="35.7" cy="129.7" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="164.4" cy="128.1" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="133.1" cy="128.2" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="136.8" cy="123.1" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="40.7" cy="117.6" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="87.8" cy="125.7" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="76.1" cy="121.3" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="157.3" cy="125.2" r="1.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="116.0" cy="134.1" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="142.1" cy="121.7" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.7" cy="118.2" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="55.2" cy="122.6" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="103.0" cy="122.9" r="1.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="31.3" cy="130.2" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="142.8" cy="128.1" r="1.5" fill="#ffffff" opacity="0.95"/>
+<circle cx="114.2" cy="132.7" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="132.7" cy="130.3" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="73.8" cy="125.1" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="163.7" cy="133.3" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="152.4" cy="120.3" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="135.6" cy="117.5" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="50.4" cy="118.8" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="90.1" cy="131.4" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="28.4" cy="126.2" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="44.5" cy="120.2" r="1.1" fill="#ffffff" opacity="0.55"/>
+<circle cx="121.7" cy="127.0" r="0.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="130.7" cy="120.0" r="1.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="163.3" cy="130.9" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="69.6" cy="125.9" r="0.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="76.1" cy="124.6" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="90.6" cy="123.0" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="49.7" cy="129.6" r="1.4" fill="#ffffff" opacity="0.55"/>
+<circle cx="41.0" cy="124.2" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="91.5" cy="118.8" r="1.4" fill="#ffffff" opacity="0.55"/>
+<circle cx="55.1" cy="119.4" r="1.5" fill="#ffffff" opacity="0.55"/>
+<circle cx="119.8" cy="136.2" r="1.5" fill="#ffffff" opacity="0.55"/>
+<rect x="188" y="112" width="136" height="30" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="197" y="131" font-size="11.5" font-weight="700" fill="#0f172a">Class 3</text>
+<text x="245" y="131" font-size="10" fill="#475569">Rural Sky</text>
+<rect x="332" y="112" width="370" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="344" y="131" font-size="11" fill="#0f172a">Low light domes on horizon; M31 obvious</text>
+<rect x="18" y="146" width="160" height="30" rx="5" fill="#1b3360" stroke="#cbd5e1" stroke-width="0.8"/>
+<circle cx="135.0" cy="164.4" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.1" cy="160.4" r="1.4" fill="#ffffff" opacity="0.95"/>
+<circle cx="147.4" cy="162.3" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="123.8" cy="166.3" r="1.1" fill="#ffffff" opacity="0.95"/>
+<circle cx="35.7" cy="163.7" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="164.4" cy="162.1" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="133.1" cy="162.2" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="136.8" cy="157.1" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="40.7" cy="151.6" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="87.8" cy="159.7" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="76.1" cy="155.3" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="157.3" cy="159.2" r="1.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="116.0" cy="168.1" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="142.1" cy="155.7" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.7" cy="152.2" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="55.2" cy="156.6" r="0.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="103.0" cy="156.9" r="1.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="31.3" cy="164.2" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="142.8" cy="162.1" r="1.5" fill="#ffffff" opacity="0.55"/>
+<circle cx="114.2" cy="166.7" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="132.7" cy="164.3" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="73.8" cy="159.1" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="163.7" cy="167.3" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="152.4" cy="154.3" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="135.6" cy="151.5" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="50.4" cy="152.8" r="0.9" fill="#ffffff" opacity="0.55"/>
+<circle cx="90.1" cy="165.4" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="28.4" cy="160.2" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="44.5" cy="154.2" r="1.1" fill="#ffffff" opacity="0.55"/>
+<circle cx="121.7" cy="161.0" r="0.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="130.7" cy="154.0" r="1.6" fill="#ffffff" opacity="0.55"/>
+<rect x="188" y="146" width="136" height="30" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="197" y="165" font-size="11.5" font-weight="700" fill="#0f172a">Class 4</text>
+<text x="245" y="165" font-size="10" fill="#475569">Rural / Suburb</text>
+<rect x="332" y="146" width="370" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="344" y="165" font-size="11" fill="#0f172a">Milky Way clear overhead; great imaging</text>
+<rect x="18" y="180" width="160" height="30" rx="5" fill="#2a4a7f" stroke="#cbd5e1" stroke-width="0.8"/>
+<circle cx="135.0" cy="198.4" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.1" cy="194.4" r="1.4" fill="#ffffff" opacity="0.95"/>
+<circle cx="147.4" cy="196.3" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="123.8" cy="200.3" r="1.1" fill="#ffffff" opacity="0.95"/>
+<circle cx="35.7" cy="197.7" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="164.4" cy="196.1" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="133.1" cy="196.2" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="136.8" cy="191.1" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="40.7" cy="185.6" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="87.8" cy="193.7" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="76.1" cy="189.3" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="157.3" cy="193.2" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="116.0" cy="202.1" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="142.1" cy="189.7" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="86.7" cy="186.2" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="55.2" cy="190.6" r="0.6" fill="#ffffff" opacity="0.55"/>
+<circle cx="103.0" cy="190.9" r="1.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="31.3" cy="198.2" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="142.8" cy="196.1" r="1.5" fill="#ffffff" opacity="0.55"/>
+<circle cx="114.2" cy="200.7" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="132.7" cy="198.3" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="73.8" cy="193.1" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="163.7" cy="201.3" r="1.7" fill="#ffffff" opacity="0.55"/>
+<rect x="188" y="180" width="136" height="30" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="197" y="199" font-size="11.5" font-weight="700" fill="#0f172a">Class 5</text>
+<text x="245" y="199" font-size="10" fill="#475569">Suburban</text>
+<rect x="332" y="180" width="370" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="344" y="199" font-size="11" fill="#0f172a">Milky Way washed out near horizon</text>
+<rect x="18" y="214" width="160" height="30" rx="5" fill="#3e6299" stroke="#cbd5e1" stroke-width="0.8"/>
+<circle cx="135.0" cy="232.4" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.1" cy="228.4" r="1.4" fill="#ffffff" opacity="0.95"/>
+<circle cx="147.4" cy="230.3" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="123.8" cy="234.3" r="1.1" fill="#ffffff" opacity="0.95"/>
+<circle cx="35.7" cy="231.7" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="164.4" cy="230.1" r="1.2" fill="#ffffff" opacity="0.95"/>
+<circle cx="133.1" cy="230.2" r="1.0" fill="#ffffff" opacity="0.95"/>
+<circle cx="136.8" cy="225.1" r="0.8" fill="#ffffff" opacity="0.95"/>
+<circle cx="40.7" cy="219.6" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="87.8" cy="227.7" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="76.1" cy="223.3" r="0.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="157.3" cy="227.2" r="1.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="116.0" cy="236.1" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="142.1" cy="223.7" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="86.7" cy="220.2" r="1.3" fill="#ffffff" opacity="0.55"/>
+<circle cx="55.2" cy="224.6" r="0.6" fill="#ffffff" opacity="0.55"/>
+<rect x="188" y="214" width="136" height="30" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="197" y="233" font-size="11.5" font-weight="700" fill="#0f172a">Class 6</text>
+<text x="245" y="233" font-size="10" fill="#475569">Bright Suburb</text>
+<rect x="332" y="214" width="370" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="344" y="233" font-size="11" fill="#0f172a">Zenith gray-blue; dual-band shines here</text>
+<rect x="18" y="248" width="160" height="30" rx="5" fill="#587ab0" stroke="#cbd5e1" stroke-width="0.8"/>
+<circle cx="135.0" cy="266.4" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.1" cy="262.4" r="1.4" fill="#ffffff" opacity="0.95"/>
+<circle cx="147.4" cy="264.3" r="0.7" fill="#ffffff" opacity="0.95"/>
+<circle cx="123.8" cy="268.3" r="1.1" fill="#ffffff" opacity="0.95"/>
+<circle cx="35.7" cy="265.7" r="0.6" fill="#ffffff" opacity="0.95"/>
+<circle cx="164.4" cy="264.1" r="1.2" fill="#ffffff" opacity="0.55"/>
+<circle cx="133.1" cy="264.2" r="1.0" fill="#ffffff" opacity="0.55"/>
+<circle cx="136.8" cy="259.1" r="0.8" fill="#ffffff" opacity="0.55"/>
+<circle cx="40.7" cy="253.6" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="87.8" cy="261.7" r="1.3" fill="#ffffff" opacity="0.55"/>
+<rect x="188" y="248" width="136" height="30" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="197" y="267" font-size="11.5" font-weight="700" fill="#0f172a">Class 7</text>
+<text x="245" y="267" font-size="10" fill="#475569">Suburb / City</text>
+<rect x="332" y="248" width="370" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="344" y="267" font-size="11" fill="#0f172a">Milky Way invisible; planets &amp; bright DSOs</text>
+<rect x="18" y="282" width="160" height="30" rx="5" fill="#7b96c2" stroke="#cbd5e1" stroke-width="0.8"/>
+<circle cx="135.0" cy="300.4" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.1" cy="296.4" r="1.4" fill="#ffffff" opacity="0.95"/>
+<circle cx="147.4" cy="298.3" r="0.7" fill="#ffffff" opacity="0.55"/>
+<circle cx="123.8" cy="302.3" r="1.1" fill="#ffffff" opacity="0.55"/>
+<circle cx="35.7" cy="299.7" r="0.6" fill="#ffffff" opacity="0.55"/>
+<rect x="188" y="282" width="136" height="30" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="197" y="301" font-size="11.5" font-weight="700" fill="#0f172a">Class 8</text>
+<text x="245" y="301" font-size="10" fill="#475569">City Sky</text>
+<rect x="332" y="282" width="370" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="344" y="301" font-size="11" fill="#0f172a">Only main constellations; Moon &amp; planets</text>
+<rect x="18" y="316" width="160" height="30" rx="5" fill="#a5b8d6" stroke="#cbd5e1" stroke-width="0.8"/>
+<circle cx="135.0" cy="334.4" r="1.3" fill="#ffffff" opacity="0.95"/>
+<circle cx="86.1" cy="330.4" r="1.4" fill="#ffffff" opacity="0.55"/>
+<rect x="188" y="316" width="136" height="30" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="197" y="335" font-size="11.5" font-weight="700" fill="#0f172a">Class 9</text>
+<text x="245" y="335" font-size="10" fill="#475569">Inner City</text>
+<rect x="332" y="316" width="370" height="30" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="344" y="335" font-size="11" fill="#0f172a">Brightest stars &amp; planets; narrowband only</text>
+<rect x="18" y="362" width="218" height="28" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+<text x="127" y="380" text-anchor="middle" font-size="10.5" font-weight="600" fill="#16a34a">Class 1–4: Galaxies &amp; Milky Way shine</text>
+<rect x="246" y="362" width="222" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="357" y="380" text-anchor="middle" font-size="10.5" font-weight="600" fill="#2563eb">Class 5–7: Smart scopes &amp; dual-band</text>
+<rect x="478" y="362" width="224" height="28" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+<text x="590" y="380" text-anchor="middle" font-size="10.5" font-weight="600" fill="#d97706">Class 8–9: Moon, planets, narrowband</text>
+</svg>

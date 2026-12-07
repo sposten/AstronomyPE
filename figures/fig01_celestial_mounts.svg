@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" style="background:#ffffff;font-family:Helvetica, Arial, sans-serif;">
+<defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    </defs>
+<rect width="720" height="340" fill="#ffffff"/>
+
+    <!-- Left panel: Alt-Azimuth Mount -->
+    <rect x="14" y="14" width="338" height="312" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <text x="183" y="38" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Alt-Azimuth Mount (Up/Down, Left/Right)</text>
+    <text x="183" y="55" text-anchor="middle" font-size="11" fill="#475569">Tracks in stair-steps; frame rotates over time</text>
+
+    <!-- Horizon ground -->
+    <line x1="40" y1="228" x2="326" y2="228" stroke="#475569" stroke-width="1.5"/>
+    <text x="56" y="243" font-size="10.5" fill="#475569">Local Horizon (0°)</text>
+
+    <!-- Sky arc -->
+    <path d="M 62 212 Q 183 84 304 198" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="278" y="140" font-size="10" fill="#475569" text-anchor="middle">Star arc</text>
+
+    <!-- Tripod & vertical axis -->
+    <line x1="183" y1="228" x2="183" y2="115" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-b)"/>
+    <text x="190" y="110" font-size="10.5" font-weight="600" fill="#2563eb">Zenith (Azimuth axis)</text>
+    <ellipse cx="183" cy="212" rx="34" ry="9" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <path d="M 158 219 L 152 213 L 160 210" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="224" y="216" font-size="10" fill="#2563eb">Azimuth</text>
+
+    <!-- Scope tube tilted -->
+    <g transform="translate(183,182) rotate(-38)">
+      <rect x="-12" y="-34" width="24" height="58" rx="4" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.6"/>
+      <rect x="-14" y="-38" width="28" height="8" rx="2" fill="#0f172a"/>
+    </g>
+    <circle cx="183" cy="182" r="5" fill="#dc2626"/>
+    <path d="M 142 182 A 41 41 0 0 1 162 146" fill="none" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr-r)"/>
+    <text x="98" y="158" font-size="10.5" font-weight="600" fill="#dc2626">Altitude</text>
+
+    <!-- Field rotation inset -->
+    <rect x="34" y="256" width="298" height="56" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="46" y="274" font-size="10.5" font-weight="700" fill="#dc2626">Result: Field Rotation</text>
+    <text x="46" y="290" font-size="10" fill="#475569">Camera stays level with horizon</text>
+    <text x="46" y="303" font-size="10" fill="#475569">while sky tilts — corners blur/crop.</text>
+    <g transform="translate(232,284)">
+      <rect x="-16" y="-12" width="32" height="24" fill="none" stroke="#475569" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+      <circle cx="10" cy="-6" r="1.8" fill="#dc2626"/>
+    </g>
+    <g transform="translate(274,284) rotate(18)">
+      <rect x="-16" y="-12" width="32" height="24" fill="none" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3,2"/>
+      <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+      <circle cx="10" cy="-6" r="1.8" fill="#dc2626"/>
+    </g>
+    <g transform="translate(310,284) rotate(36)">
+      <rect x="-16" y="-12" width="32" height="24" fill="none" stroke="#dc2626" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+      <circle cx="10" cy="-6" r="1.8" fill="#dc2626"/>
+    </g>
+
+    <!-- Right panel: Equatorial Mount -->
+    <rect x="368" y="14" width="338" height="312" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <text x="537" y="38" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Equatorial Mount (Tilted to Earth&apos;s Axis)</text>
+    <text x="537" y="55" text-anchor="middle" font-size="11" fill="#475569">One smooth motor turns with Earth; zero rotation</text>
+
+    <!-- Ground -->
+    <line x1="394" y1="228" x2="680" y2="228" stroke="#475569" stroke-width="1.5"/>
+    <text x="404" y="243" font-size="10.5" fill="#475569">Wedge angle = your latitude</text>
+
+    <!-- Polar axis pointing to Polaris -->
+    <line x1="510" y1="228" x2="615" y2="95" stroke="#16a34a" stroke-width="2.4" marker-end="url(#arr-g)"/>
+    <circle cx="622" cy="86" r="4.5" fill="#d97706" stroke="#0f172a" stroke-width="1"/>
+    <text x="630" y="90" font-size="10.5" font-weight="700" fill="#0f172a">Polaris</text>
+    <text x="630" y="103" font-size="9.5" fill="#475569">(Celestial Pole)</text>
+
+    <!-- Latitude angle arc -->
+    <path d="M 555 228 A 45 45 0 0 0 537 192" fill="none" stroke="#d97706" stroke-width="1.6"/>
+    <text x="562" y="218" font-size="10" font-weight="600" fill="#d97706">Latitude</text>
+
+    <!-- RA rotation ring & clean non-overlapping label -->
+    <ellipse cx="556" cy="170" rx="28" ry="11" transform="rotate(-52 556 170)" fill="none" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="394" y="90" font-size="10.5" font-weight="700" fill="#16a34a">RA Axis</text>
+    <text x="394" y="103" font-size="9.5" fill="#475569">(1 rev / 23h 56m)</text>
+    <line x1="448" y1="96" x2="554" y2="128" stroke="#16a34a" stroke-width="1" stroke-dasharray="3,2"/>
+
+    <!-- Scope tube + counterweight -->
+    <line x1="525" y1="146" x2="588" y2="195" stroke="#0f172a" stroke-width="3"/>
+    <rect x="576" y="188" width="16" height="12" rx="2" fill="#475569"/>
+    <g transform="translate(523,144) rotate(-52)">
+      <rect x="-11" y="-30" width="22" height="54" rx="4" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.6"/>
+      <rect x="-13" y="-34" width="26" height="7" rx="2" fill="#0f172a"/>
+    </g>
+    <text x="598" y="205" font-size="9.5" fill="#475569">Counterweight</text>
+
+    <!-- No field rotation inset -->
+    <rect x="388" y="256" width="298" height="56" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="400" y="274" font-size="10.5" font-weight="700" fill="#16a34a">Result: Zero Field Rotation</text>
+    <text x="400" y="290" font-size="10" fill="#475569">Camera rolls along the sky arc</text>
+    <text x="400" y="303" font-size="10" fill="#475569">— multi-minute subs stay pinpoint.</text>
+    <g transform="translate(588,284)">
+      <rect x="-16" y="-12" width="32" height="24" fill="none" stroke="#16a34a" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+      <circle cx="10" cy="-6" r="1.8" fill="#16a34a"/>
+    </g>
+    <g transform="translate(630,284)">
+      <rect x="-16" y="-12" width="32" height="24" fill="none" stroke="#16a34a" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+      <circle cx="10" cy="-6" r="1.8" fill="#16a34a"/>
+    </g>
+    <g transform="translate(668,284)">
+      <rect x="-16" y="-12" width="32" height="24" fill="none" stroke="#16a34a" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+      <circle cx="10" cy="-6" r="1.8" fill="#16a34a"/>
+    </g>
+    
+</svg>

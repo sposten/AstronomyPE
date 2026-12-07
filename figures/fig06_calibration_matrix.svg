@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" style="background:#ffffff;font-family:Helvetica, Arial, sans-serif;">
+<defs>
+    <radialGradient id="vig" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="70%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <radialGradient id="flatg" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="70%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <marker id="arr-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    </defs>
+<rect width="720" height="240" fill="#ffffff"/>
+<text x="20" y="28" font-size="14" font-weight="700" fill="#0f172a">How Calibration Frames Clean Every Raw Exposure</text>
+<text x="20" y="45" font-size="11" fill="#475569">Formula:  Calibrated Frame  =  (Raw Light − Master Dark)  /  Normalized (Master Flat − Master Bias)</text>
+<rect x="18" y="66" width="114" height="114" rx="6" fill="url(#vig)" stroke="#0f172a" stroke-width="1.4"/>
+<ellipse cx="75" cy="123" rx="28" ry="12" transform="rotate(-25 75 123)" fill="#93c5fd" opacity="0.6"/>
+<ellipse cx="75" cy="123" rx="8" ry="5" transform="rotate(-25 75 123)" fill="#fef9c3"/>
+<circle cx="40" cy="92" r="1.6" fill="#ffffff"/>
+<circle cx="110" cy="98" r="1.6" fill="#ffffff"/>
+<circle cx="100" cy="154" r="1.6" fill="#ffffff"/>
+<circle cx="48" cy="150" r="1.6" fill="#ffffff"/>
+<circle cx="80" cy="88" r="1.6" fill="#ffffff"/>
+<circle cx="50" cy="110" r="11" fill="none" stroke="#020617" stroke-width="4" opacity="0.55"/>
+<rect x="44" y="130" width="2.5" height="2.5" fill="#ef4444"/>
+<rect x="104" y="118" width="2.5" height="2.5" fill="#22c55e"/>
+<rect x="86" y="160" width="2.5" height="2.5" fill="#ef4444"/>
+<rect x="62" y="90" width="2.5" height="2.5" fill="#38bdf8"/>
+<text x="75.0" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">1. Raw Light</text>
+<text x="75.0" y="212" text-anchor="middle" font-size="9.5" fill="#475569">Signal + hot pixels</text>
+<text x="75.0" y="224" text-anchor="middle" font-size="9.5" fill="#475569">+ vignette + dust</text>
+<text x="147" y="130" text-anchor="middle" font-size="22" font-weight="700" fill="#dc2626">−</text>
+<rect x="162" y="66" width="114" height="114" rx="6" fill="#090d16" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="188" y="130" width="2.5" height="2.5" fill="#ef4444"/>
+<rect x="248" y="118" width="2.5" height="2.5" fill="#22c55e"/>
+<rect x="230" y="160" width="2.5" height="2.5" fill="#ef4444"/>
+<rect x="206" y="90" width="2.5" height="2.5" fill="#38bdf8"/>
+<text x="219.0" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">2. Master Dark</text>
+<text x="219.0" y="212" text-anchor="middle" font-size="9.5" fill="#475569">Cap ON; same exp,</text>
+<text x="219.0" y="224" text-anchor="middle" font-size="9.5" fill="#475569">ISO &amp; temperature</text>
+<text x="291" y="130" text-anchor="middle" font-size="22" font-weight="700" fill="#2563eb">÷</text>
+<rect x="306" y="66" width="114" height="114" rx="6" fill="url(#flatg)" stroke="#0f172a" stroke-width="1.4"/>
+<circle cx="338" cy="110" r="11" fill="none" stroke="#475569" stroke-width="4" opacity="0.65"/>
+<text x="363.0" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">3. Master Flat</text>
+<text x="363.0" y="212" text-anchor="middle" font-size="9.5" fill="#475569">Even light source;</text>
+<text x="363.0" y="224" text-anchor="middle" font-size="9.5" fill="#475569">maps dust &amp; vignette</text>
+<text x="435" y="130" text-anchor="middle" font-size="18" font-weight="700" fill="#475569">(−)</text>
+<rect x="450" y="66" width="114" height="114" rx="6" fill="#1e293b" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="458" y1="70" x2="458" y2="176" stroke="#334155" stroke-width="2"/>
+<line x1="470" y1="70" x2="470" y2="176" stroke="#334155" stroke-width="2"/>
+<line x1="482" y1="70" x2="482" y2="176" stroke="#334155" stroke-width="2"/>
+<line x1="494" y1="70" x2="494" y2="176" stroke="#334155" stroke-width="2"/>
+<line x1="506" y1="70" x2="506" y2="176" stroke="#334155" stroke-width="2"/>
+<line x1="518" y1="70" x2="518" y2="176" stroke="#334155" stroke-width="2"/>
+<line x1="530" y1="70" x2="530" y2="176" stroke="#334155" stroke-width="2"/>
+<line x1="542" y1="70" x2="542" y2="176" stroke="#334155" stroke-width="2"/>
+<line x1="554" y1="70" x2="554" y2="176" stroke="#334155" stroke-width="2"/>
+<text x="507.0" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">4. Master Bias</text>
+<text x="507.0" y="212" text-anchor="middle" font-size="9.5" fill="#475569">Cap ON; fastest</text>
+<text x="507.0" y="224" text-anchor="middle" font-size="9.5" fill="#475569">shutter (read noise)</text>
+<line x1="568" y1="123" x2="583" y2="123" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arr-k)"/>
+<rect x="588" y="66" width="114" height="114" rx="6" fill="#172033" stroke="#16a34a" stroke-width="2.2"/>
+<ellipse cx="645" cy="123" rx="28" ry="12" transform="rotate(-25 645 123)" fill="#93c5fd" opacity="0.7"/>
+<ellipse cx="645" cy="123" rx="8" ry="5" transform="rotate(-25 645 123)" fill="#fef9c3"/>
+<circle cx="610" cy="92" r="1.6" fill="#ffffff"/>
+<circle cx="680" cy="98" r="1.6" fill="#ffffff"/>
+<circle cx="670" cy="154" r="1.6" fill="#ffffff"/>
+<circle cx="618" cy="150" r="1.6" fill="#ffffff"/>
+<circle cx="650" cy="88" r="1.6" fill="#ffffff"/>
+<text x="645.0" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16a34a">Clean Light!</text>
+<text x="645.0" y="212" text-anchor="middle" font-size="9.5" fill="#475569">Flat field, no dust</text>
+<text x="645.0" y="224" text-anchor="middle" font-size="9.5" fill="#475569">rings or hot pixels</text>
+</svg>

@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 332" width="720" height="332" style="background:#ffffff;font-family:Helvetica, Arial, sans-serif;">
+<defs></defs>
+<rect width="720" height="332" fill="#ffffff"/>
+<text x="18" y="26" font-size="14" font-weight="700" fill="#0f172a">Star-Shape Diagnostic Card: Zoom to 200% and Match What You See</text>
+<rect x="18" y="42" width="222" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="28" y="52" width="202" height="82" rx="5" fill="#0b132b"/>
+<circle cx="64" cy="78" r="2.4" fill="#ffffff"/>
+<circle cx="130" cy="96" r="2.4" fill="#ffffff"/>
+<circle cx="194" cy="76" r="2.4" fill="#ffffff"/>
+<circle cx="90" cy="124" r="2.4" fill="#ffffff"/>
+<circle cx="164" cy="120" r="2.4" fill="#ffffff"/>
+<text x="30" y="151" font-size="11" font-weight="700" fill="#16a34a">1. Pinpoint (Good!)</text>
+<text x="30" y="166" font-size="9.5" fill="#475569">Tight, round, crisp</text>
+<rect x="249" y="42" width="222" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="259" y="52" width="202" height="82" rx="5" fill="#0b132b"/>
+<line x1="285" y1="81" x2="305" y2="75" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="351" y1="99" x2="371" y2="93" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="415" y1="79" x2="435" y2="73" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="311" y1="127" x2="331" y2="121" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="385" y1="123" x2="405" y2="117" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+<text x="261" y="151" font-size="11" font-weight="700" fill="#dc2626">2. Uniform Trails</text>
+<text x="261" y="166" font-size="9.5" fill="#475569">Shutter too long / tracking off</text>
+<rect x="480" y="42" width="222" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="490" y="52" width="202" height="82" rx="5" fill="#0b132b"/>
+<circle cx="591" cy="93" r="2.4" fill="#ffffff"/>
+<line x1="524" y1="70" x2="516" y2="84" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="658" y1="72" x2="664" y2="86" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="520" y1="108" x2="530" y2="120" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="660" y1="106" x2="648" y2="120" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="492" y="151" font-size="11" font-weight="700" fill="#d97706">3. Curved / Corner Arcs</text>
+<text x="492" y="166" font-size="9.5" fill="#475569">Alt-Az field rotation</text>
+<rect x="18" y="186" width="222" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="28" y="196" width="202" height="82" rx="5" fill="#0b132b"/>
+<circle cx="64" cy="222" r="8" fill="#93c5fd" opacity="0.28"/>
+<circle cx="64" cy="222" r="5" fill="#e2e8f0" opacity="0.7"/>
+<circle cx="130" cy="240" r="8" fill="#93c5fd" opacity="0.28"/>
+<circle cx="130" cy="240" r="5" fill="#e2e8f0" opacity="0.7"/>
+<circle cx="194" cy="220" r="8" fill="#93c5fd" opacity="0.28"/>
+<circle cx="194" cy="220" r="5" fill="#e2e8f0" opacity="0.7"/>
+<circle cx="90" cy="268" r="8" fill="#93c5fd" opacity="0.28"/>
+<circle cx="90" cy="268" r="5" fill="#e2e8f0" opacity="0.7"/>
+<circle cx="164" cy="264" r="8" fill="#93c5fd" opacity="0.28"/>
+<circle cx="164" cy="264" r="5" fill="#e2e8f0" opacity="0.7"/>
+<text x="30" y="295" font-size="11" font-weight="700" fill="#2563eb">4. Soft Bloated Discs</text>
+<text x="30" y="310" font-size="9.5" fill="#475569">Missed focus or dew/seeing</text>
+<rect x="249" y="186" width="222" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="259" y="196" width="202" height="82" rx="5" fill="#0b132b"/>
+<polyline points="288,224 294,218 299,225 303,220" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="354,242 360,236 365,243 369,238" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="418,222 424,216 429,223 433,218" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="314,270 320,264 325,271 329,266" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="388,266 394,260 399,267 403,262" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="261" y="295" font-size="11" font-weight="700" fill="#dc2626">5. Jagged / Double Stars</text>
+<text x="261" y="310" font-size="9.5" fill="#475569">Wind gust or tripod bump</text>
+<rect x="480" y="186" width="222" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="490" y="196" width="202" height="82" rx="5" fill="#0b132b"/>
+<line x1="500" y1="204" x2="507" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="500" y1="218" x2="507" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="500" y1="232" x2="507" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="500" y1="246" x2="507" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="500" y1="260" x2="507" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="512" y1="204" x2="519" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="512" y1="218" x2="519" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="512" y1="232" x2="519" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="512" y1="246" x2="519" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="512" y1="260" x2="519" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="524" y1="204" x2="531" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="524" y1="218" x2="531" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="524" y1="232" x2="531" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="524" y1="246" x2="531" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="524" y1="260" x2="531" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="536" y1="204" x2="543" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="536" y1="218" x2="543" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="536" y1="232" x2="543" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="536" y1="246" x2="543" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="536" y1="260" x2="543" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="548" y1="204" x2="555" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="548" y1="218" x2="555" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="548" y1="232" x2="555" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="548" y1="246" x2="555" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="548" y1="260" x2="555" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="560" y1="204" x2="567" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="560" y1="218" x2="567" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="560" y1="232" x2="567" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="560" y1="246" x2="567" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="560" y1="260" x2="567" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="572" y1="204" x2="579" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="572" y1="218" x2="579" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="572" y1="232" x2="579" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="572" y1="246" x2="579" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="572" y1="260" x2="579" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="584" y1="204" x2="591" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="584" y1="218" x2="591" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="584" y1="232" x2="591" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="584" y1="246" x2="591" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="584" y1="260" x2="591" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="596" y1="204" x2="603" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="596" y1="218" x2="603" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="596" y1="232" x2="603" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="596" y1="246" x2="603" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="596" y1="260" x2="603" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="608" y1="204" x2="615" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="608" y1="218" x2="615" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="608" y1="232" x2="615" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="608" y1="246" x2="615" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="608" y1="260" x2="615" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="620" y1="204" x2="627" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="620" y1="218" x2="627" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="620" y1="232" x2="627" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="620" y1="246" x2="627" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="620" y1="260" x2="627" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="632" y1="204" x2="639" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="632" y1="218" x2="639" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="632" y1="232" x2="639" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="632" y1="246" x2="639" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="632" y1="260" x2="639" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="644" y1="204" x2="651" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="644" y1="218" x2="651" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="644" y1="232" x2="651" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="644" y1="246" x2="651" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="644" y1="260" x2="651" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="656" y1="204" x2="663" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="656" y1="218" x2="663" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="656" y1="232" x2="663" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="656" y1="246" x2="663" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="656" y1="260" x2="663" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="668" y1="204" x2="675" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="668" y1="218" x2="675" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="668" y1="232" x2="675" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="668" y1="246" x2="675" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="668" y1="260" x2="675" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="680" y1="204" x2="687" y2="213" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="680" y1="218" x2="687" y2="227" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="680" y1="232" x2="687" y2="241" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="680" y1="246" x2="687" y2="255" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<line x1="680" y1="260" x2="687" y2="269" stroke="#475569" stroke-width="1.2" opacity="0.65"/>
+<circle cx="526" cy="222" r="2.2" fill="#ffffff"/>
+<circle cx="592" cy="240" r="2.2" fill="#ffffff"/>
+<circle cx="656" cy="220" r="2.2" fill="#ffffff"/>
+<circle cx="552" cy="268" r="2.2" fill="#ffffff"/>
+<circle cx="626" cy="264" r="2.2" fill="#ffffff"/>
+<text x="492" y="295" font-size="11" font-weight="700" fill="#4f46e5">6. Diagonal Streaks</text>
+<text x="492" y="310" font-size="9.5" fill="#475569">Walking noise (need dithering)</text>
+</svg>
