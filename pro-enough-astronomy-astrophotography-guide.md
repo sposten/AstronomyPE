@@ -45,14 +45,17 @@ Before you point *anything* optical at the sky, we need to lock down one non-neg
 The Sun is a magnificent target—sunspots, solar granulation, and eclipses are unforgettable—but it is also a nuclear furnace pouring concentrated visible, infrared, and ultraviolet energy onto your optics. A lens or mirror acts exactly like a magnifying glass burning a dry leaf, except the leaf is your retina or your camera sensor.
 
 > [!CAUTION]
-> **NEVER look at the Sun through binoculars, a camera optical viewfinder, a finder scope, or any telescope without a certified ISO 12312-2 full-aperture solar filter mounted securely over the FRONT objective.**
+> **NEVER look at the Sun through binoculars, a camera optical viewfinder, a finder scope, or any telescope without a full-aperture solar filter from a reputable maker mounted securely over the FRONT objective.**
 > - **Permanent blindness happens in a fraction of a second—painlessly.** Your retina has no pain receptors, so you will not feel the burn until your vision is already damaged.
 > - **Never use screw-in "eyepiece solar filters"** sold with old or junk telescopes. By the time sunlight reaches the eyepiece, it is already focused to oven temperatures; those tiny glass filters shatter without warning directly in front of your eye.
 > - **Always remove or cap your finder scope** (and guide scope) during daytime solar work. A 30 mm finder scope pointed at the Sun will happily burn your forehead, melt a plastic cap, or blind a curious bystander who peeks through it.
 > - **Inspect your solar film before every single session.** Hold the front filter up to a bright indoor lamp; if you see *any* pinhole, tear, crease, or loose tape, throw it away and replace it.
 > - **Camera sensors fry too.** Never aim an unfiltered DSLR, mirrorless camera, or smart telescope at the Sun—not even "just to frame it." Smart telescopes like the Seestar and Dwarf ship with dedicated clip-on front solar filters; attach them *before* powering on or slewing toward the Sun.
 
-Safe daytime solar viewing uses either a certified **ISO 12312-2** white-light front filter (such as Baader AstroSolar Safety Film or a glass front filter firmly secured so wind cannot blow it off) or a purpose-built **Hydrogen-alpha (H-alpha) solar telescope** engineered specifically for viewing solar prominences.
+Safe daytime solar viewing uses either a white-light front filter made for optics by a reputable maker (such as Baader AstroSolar Safety Film or a glass front filter firmly secured so wind cannot blow it off) or a purpose-built **Hydrogen-alpha (H-alpha) solar telescope** engineered specifically for viewing solar prominences.
+
+> [!NOTE]
+> **About "ISO 12312-2":** that standard covers eclipse glasses and handheld solar viewers you look through directly. **No standard covers filters for telescopes, binoculars, or camera lenses**, so a box that says "ISO 12312-2 certified" on a telescope filter is not a guarantee. The American Astronomical Society's advice: buy telescope solar filters from established makers whose filter material is tested to the same light-blocking limits, and never use eclipse glasses as a filter in front of optics.
 
 #### Red-Light Etiquette & Protecting Night Vision
 
@@ -677,7 +680,7 @@ The smart telescope market has matured rapidly into distinct categories—from b
 
 #### What Smart Telescopes Still Cannot Beat (Honest Limitations)
 
-Smart telescopes are phenomenal at **deep-sky nebulae, galaxies, star clusters, the Moon, and (with their certified front solar filter) sunspots**. They are **NOT** planetary powerhouses: because most use short 150–335 mm focal lengths, Jupiter and Saturn look tiny—you can spot Jupiter's four moons and Saturn's tiny oblong ring shape, but you will not resolve fine cloud swirls like an 8-inch Dobsonian or SCT. And if you crave the quiet magic of real live photons hitting your retina directly through glass eyepieces, pair a smart scope with binoculars or a visual Dobsonian—they complement each other brilliantly!
+Smart telescopes are phenomenal at **deep-sky nebulae, galaxies, star clusters, the Moon, and (with their maker's front solar filter) sunspots**. They are **NOT** planetary powerhouses: because most use short 150–335 mm focal lengths, Jupiter and Saturn look tiny—you can spot Jupiter's four moons and Saturn's tiny oblong ring shape, but you will not resolve fine cloud swirls like an 8-inch Dobsonian or SCT. And if you crave the quiet magic of real live photons hitting your retina directly through glass eyepieces, pair a smart scope with binoculars or a visual Dobsonian—they complement each other brilliantly!
 
 ---
 
@@ -1256,7 +1259,7 @@ Every astronomy, optics, mount, sensor, smart-telescope, and processing term use
 - **IC (Index Catalogue):** Supplemental deep-sky catalog of 5,386 nebulae, galaxies, and clusters (e.g., `IC 1805`, the Heart Nebula).
 - **Integration Time:** The total combined exposure time of all stacked frames (e.g., 60 frames × 2 minutes = 2 hours integration).
 - **Intervalometer:** A programmable timer cable (or in-camera setting) that triggers a continuous series of long exposures hands-free.
-- **ISO 12312-2:** The international safety certification standard for direct solar viewing glasses and full-aperture front solar filters.
+- **ISO 12312-2:** The international safety standard for eclipse glasses and handheld viewers used to look at the Sun directly. It does not cover filters for telescopes, binoculars, or cameras; for those, use filters from reputable makers whose material meets the same light-blocking limits.
 
 ### L
 - **Light Frame:** An actual exposure of your night-sky target.
@@ -1365,4 +1368,4 @@ Every astronomer has driven an hour into the mountains only to watch surprise cl
 
 ---
 
-*© 2026 Sam Posten, ProEnough LLC. This guide is free to read, print, share, and adapt under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0): credit "Sam Posten, ProEnough LLC (proenough.com)" and share any adapted versions under the same license. Latest edition and source: [proenough.com/guides3/](https://proenough.com/guides3/) · [github.com/sposten/AstronomyPE](https://github.com/sposten/AstronomyPE).*
+*© 2026 Sam Posten, ProEnough LLC. This guide is free to read, print, share, and adapt under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0): credit "Sam Posten, ProEnough LLC (proenough.com)" and share any adapted versions under the same license. Latest edition and source: [proenough.com/guides](https://proenough.com/guides/) · [github.com/sposten/AstronomyPE](https://github.com/sposten/AstronomyPE).*

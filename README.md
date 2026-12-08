@@ -21,10 +21,6 @@ A friendly, practical, zero-gatekeeping introduction to visual astronomy, DSLR/m
 8. **Appendix B:** Complete A–Z Glossary of astronomy, optics, mount, sensor, and processing terms.
 9. **Appendix C:** Where to Learn More (classic books, YouTube teachers, free software hubs, and communities).
 
-## Read It Online
-
-The latest edition of this guide and Batch 3 of the series is published free at **[proenough.com/guides3/](https://proenough.com/guides3/)**.
-
 ## Build
 
 To regenerate the SVG figures and rebuild the standalone HTML and PDF locally:
@@ -33,6 +29,14 @@ To regenerate the SVG figures and rebuild the standalone HTML and PDF locally:
 MPLCONFIGDIR=/tmp/mpl uv run --no-project --with matplotlib --with numpy python figures/make_figures.py
 ~/Claude/pe-guides-kit/.venv/bin/python ~/Claude/pe-guides-kit/build_guide.py pro-enough-astronomy-astrophotography-guide.md
 ```
+
+## Read It Online
+
+The latest edition of this guide, and the rest of the series, is free at **[proenough.com/guides](https://proenough.com/guides/)**.
+
+## Suggest a Change
+
+Corrections and improvements are welcome. [Open an issue](../../issues/new/choose) to flag a mistake, or send a pull request that edits `pro-enough-astronomy-astrophotography-guide.md` (the HTML and PDF are rebuilt after merging). See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the details.
 
 ## License
 
